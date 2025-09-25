@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loops</title>
+</head>
+<body>
+    <h1>
+        JS Loops
+    </h1>
+    <p id="domain_expansion">
+
+    </p>
+    <script>
+        var domain = ['Malevolent Shrine', "Infinite Void","Self Emodiment of Perfection"]
+        var expansionText = ''
+        for (var i = 0; i<domain.length; i++){
+            expansionText += domain[i] + '<br>'
+        }
+        document.getElementById('domain_expansion').innerHTML = expansionText
+        
+        
+
+
+    </script>
+    
+</body>
+</html>
